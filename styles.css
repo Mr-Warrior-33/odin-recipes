@@ -1,0 +1,22 @@
+body {
+  font-family: Cursive, Arial, "Times New Roman";
+  background-color: #FAFAFA;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 100px;
+  color: #FF6B35;
+  font-size: 40px;
+}
+
+ul {
+  display: flex;
+  justify-content: space-around;
+  color: #F59E0B;
+}
+
+a {
+  color: #0A7C6E;
+  font-size: 25px;
+}
